@@ -1,4 +1,4 @@
-A small job board for an insiderOne work sample. It is made up: the jobs and companies are not real.
+A small job board for an insiderOne work sample. It is made up, the jobs and companies are not real.
 
 What I built: saved jobs
 What it does. Every job has a Save button, and a Saved jobs list on the same page shows what you have kept, each with a Remove button. The list is still there after a reload. Saved jobs are kept in data/saved.json on the server (created on first save, ignored by git; set SAVED_FILE to move it).
